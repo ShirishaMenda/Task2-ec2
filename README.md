@@ -34,4 +34,5 @@ main.tf
 Output.tf
 .gitignore
 
+https://github.com/ShirishaMenda/Task2-ec2.git
 
